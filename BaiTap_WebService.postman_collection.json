@@ -1,0 +1,110 @@
+{
+  "info": {
+    "name": "BaiTap_WebService",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "BTTH3 - Thực hành với Postman dùng API mẫu jsonplaceholder.typicode.com"
+  },
+  "item": [
+    {
+      "name": "GET tất cả bài viết",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ]
+        },
+        "description": "Lấy danh sách 100 bài viết. Kết quả mong đợi: status 200 OK, Content-Type application/json."
+      },
+      "response": []
+    },
+    {
+      "name": "GET bài viết id=1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts/1",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        },
+        "description": "Lấy một bài viết cụ thể có id = 1. Kết quả mong đợi: status 200 OK, body trả về 1 object JSON."
+      },
+      "response": []
+    },
+    {
+      "name": "POST tạo bài viết mới",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Bai tap Postman\",\n  \"body\": \"Noi dung bai viet\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ]
+        },
+        "description": "Tạo bài viết mới bằng phương thức POST. Kết quả mong đợi: status 201 Created, body trả về object kèm id mới."
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE bài viết id=1",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts/1",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        },
+        "description": "Xóa bài viết id = 1. Vì đây là API giả lập nên không xóa thật. Kết quả mong đợi: status 200 OK."
+      },
+      "response": []
+    }
+  ]
+}
